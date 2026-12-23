@@ -1,0 +1,84 @@
+name: Test and deploy
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: pages, cancel-in-progress: true }
+env:
+  SITE_URL: https://arashkstudio.github.io/arashk-fonts/
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm install --no-save playwright@1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/e2e.mjs
+      - if: always()
+        run: mkdir -p report && cp package-lock.json report/ || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: report-build, path: report }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+
+  fonts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install fonttools
+      - run: python scripts/verify_remote.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: report-fonts, path: report }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
+
+  live:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save playwright@1
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: node scripts/e2e.mjs "$SITE_URL"
+        env: { E2E_BROWSERS: 'chromium,firefox,webkit' }
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: report-live, path: report }
+
+  # Saves the test reports on a side branch so they can be read without downloading artifacts.
+  report:
+    needs: [build, fonts, deploy, live]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out, pattern: report-*, merge-multiple: true }
+      - name: Push reports
+        env:
+          TOKEN: ${{ github.token }}
+          RESULTS: "run ${{ github.run_id }} commit ${{ github.sha }} build=${{ needs.build.result }} fonts=${{ needs.fonts.result }} deploy=${{ needs.deploy.result }} live=${{ needs.live.result }}"
+        run: |
+          mkdir -p out && cd out && echo "$RESULTS" > status.txt
+          git init -q -b qa-reports
+          git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "QA report for $GITHUB_SHA"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" qa-reports
