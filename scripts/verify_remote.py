@@ -8,6 +8,9 @@ from fontTools.ttLib import TTFont
 FONTS = [json.loads(x) for x in re.findall(r"^  (\{.*\}),$", Path("src/data/fonts.ts").read_text(), re.M)]
 NEED = "اآبپتثجچحخدذرزژسشصضطظعغفقکگلمنوهیئ۰۱۲۳۴۵۶۷۸۹"
 
+# Listed by the catalogue but left off the site: the served file has no Persian glyphs at that weight.
+OMITTED = {"Cairo": {1000}, "Cairo Play": {1000}}
+
 
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Python-urllib"}), timeout=60) as r:
@@ -33,6 +36,7 @@ for font in FONTS:
         axis = next((a for a in entry.get("axes", []) if a["tag"] == "wght"), None)
         if axis:
             listed |= {w for w in range(100, 1001, 100) if axis["min"] <= w <= axis["max"]}
+        listed -= OMITTED.get(name, set())
         if listed != set(font["weights"]):
             problems.append(f"weights differ: site {font['weights']} catalogue {sorted(listed)}")
     for weight in font["weights"]:
