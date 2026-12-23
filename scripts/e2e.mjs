@@ -74,7 +74,7 @@ for (const engine of (process.env.E2E_BROWSERS ?? 'chromium').split(',')) {
       t((await page.locator('.card h3').first().innerText()) === 'Firjar', 'sorting');
       while (await page.locator('.center .btn').count()) await page.click('.center .btn');
       const links = await page.locator('.card-actions a.primary').evaluateAll((a) => a.map((x) => x.href));
-      t(links.length === 55 && new Set(links).size === 55 && links.every((l) => l.startsWith('https://fonts.google.com/specimen/')), '55 unique download links');
+      t(links.length === 55 && new Set(links).size === 55 && links.filter((l) => l.startsWith('https://fonts.google.com/specimen/')).length === 54 && links.includes('https://github.com/google/fonts/tree/main/ofl/thabit'), '55 unique download links');
       await page.click('[aria-label="نمایش فهرستی"]');
       await page.locator('.card .fav').first().click();
       await page.reload();

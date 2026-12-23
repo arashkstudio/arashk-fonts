@@ -21,7 +21,12 @@ lines, failures = [], 0
 for font in FONTS:
     name, problems = font["name"], []
     entry = catalogue.get(name)
-    if not entry:
+    if font.get("source"):
+        try:
+            get(font["source"])
+        except Exception as error:
+            problems.append(f"source page: {error}")
+    elif not entry:
         problems.append("not in the public catalogue (download page unconfirmed)")
     else:
         listed = {int(k) for k in entry["fonts"] if k.isdigit()}

@@ -15,4 +15,6 @@ export interface Font {
   license: string;
   added: string;
   description: string;
+  /** Official source page, for families that have no public specimen page */
+  source?: string;
 }

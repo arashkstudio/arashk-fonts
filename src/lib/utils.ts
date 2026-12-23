@@ -9,7 +9,7 @@ export const byId = (id: string): Font | undefined => FONTS.find((f) => f.id ===
 export const categoryTitle = (f: Font) => CATEGORIES.find((c) => c.id === f.category)!.title;
 
 /** Official individual download page of a family. */
-export const downloadUrl = (f: Font) => `https://fonts.google.com/specimen/${f.name.replace(/ /g, '+')}`;
+export const downloadUrl = (f: Font) => f.source ?? `https://fonts.google.com/specimen/${f.name.replace(/ /g, '+')}`;
 
 export const closestWeight = (f: Font, wanted: number) =>
   f.weights.reduce((a, b) => (Math.abs(b - wanted) < Math.abs(a - wanted) ? b : a));
