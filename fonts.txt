@@ -1,0 +1,56 @@
+PASS | Alan Sans | 7 weights | 
+PASS | Alexandria | 9 weights | 
+PASS | Almarai | 4 weights | 
+PASS | Alyamama | 7 weights | 
+PASS | Amiri | 2 weights | 
+PASS | Aref Ruqaa | 2 weights | 
+PASS | Aref Ruqaa Ink | 2 weights | 
+PASS | Badeen Display | 1 weights | 
+PASS | Baloo Bhaijaan 2 | 5 weights | 
+PASS | Beiruti | 8 weights | 
+PASS | Blaka | 1 weights | 
+PASS | Blaka Hollow | 1 weights | 
+PASS | Blaka Ink | 1 weights | 
+PASS | Cairo | 8 weights | 
+PASS | Cairo Play | 8 weights | 
+PASS | Cascadia Code | 6 weights | 
+PASS | Cascadia Mono | 6 weights | 
+PASS | Changa | 7 weights | 
+PASS | El Messiri | 4 weights | 
+PASS | Estedad | 9 weights | 
+PASS | Firjar | 8 weights | 
+PASS | Fustat | 7 weights | 
+PASS | Google Sans | 4 weights | 
+PASS | Gulzar | 1 weights | 
+PASS | Handjet | 9 weights | 
+PASS | Harmattan | 4 weights | 
+PASS | IBM Plex Sans Arabic | 7 weights | 
+PASS | Jomhuria | 1 weights | 
+PASS | Katibeh | 1 weights | 
+PASS | Kufam | 6 weights | 
+PASS | Lalezar | 1 weights | 
+PASS | Lateef | 7 weights | 
+PASS | Lemonada | 5 weights | 
+PASS | Mada | 8 weights | 
+PASS | Marhey | 5 weights | 
+PASS | Markazi Text | 4 weights | 
+PASS | Mirza | 4 weights | 
+PASS | Noto Kufi Arabic | 9 weights | 
+PASS | Noto Naskh Arabic | 4 weights | 
+PASS | Noto Nastaliq Urdu | 4 weights | 
+PASS | Noto Sans Arabic | 9 weights | 
+PASS | Oi | 1 weights | 
+PASS | Parastoo | 4 weights | 
+PASS | Playpen Sans Arabic | 8 weights | 
+PASS | Qahiri | 1 weights | 
+PASS | Rakkas | 1 weights | 
+PASS | Reem Kufi | 4 weights | 
+PASS | Reem Kufi Fun | 4 weights | 
+PASS | Reem Kufi Ink | 1 weights | 
+PASS | Rubik | 7 weights | 
+PASS | Scheherazade New | 4 weights | 
+PASS | Thabit | 2 weights | 
+PASS | Vazirmatn | 9 weights | 
+PASS | Vibes | 1 weights | 
+PASS | Zain | 6 weights | 
+TOTAL 55 PASSED 55 FAILED 0

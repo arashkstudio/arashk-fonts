@@ -1,0 +1,145 @@
+PASS | chromium 320px layout on all pages 
+PASS | chromium 320px no console errors 
+PASS | chromium 375px layout on all pages 
+PASS | chromium 375px no console errors 
+PASS | chromium 390px layout on all pages 
+PASS | chromium 390px no console errors 
+PASS | chromium 430px layout on all pages 
+PASS | chromium 430px no console errors 
+PASS | chromium 768px layout on all pages 
+PASS | chromium 768px no console errors 
+PASS | chromium 1024px layout on all pages 
+PASS | chromium 1024px no console errors 
+PASS | chromium 1280px layout on all pages 
+PASS | chromium 1280px no console errors 
+PASS | chromium 1440px layout on all pages 
+PASS | chromium 1440px no console errors 
+PASS | chromium 390px navigation and library load
+PASS | chromium 390px search with Arabic yeh
+PASS | chromium 390px category filter
+PASS | chromium 390px sorting
+PASS | chromium 390px 55 unique download links
+PASS | chromium 390px favorite survives reload
+PASS | chromium 390px favorite removal
+PASS | chromium 390px compare four
+PASS | chromium 390px compare remove
+PASS | chromium 390px playground text and weight
+PASS | chromium 390px theme survives reload
+PASS | chromium 390px deep link
+PASS | chromium 390px no errors during flows 
+PASS | chromium 1440px navigation and library load
+PASS | chromium 1440px search with Arabic yeh
+PASS | chromium 1440px category filter
+PASS | chromium 1440px sorting
+PASS | chromium 1440px 55 unique download links
+PASS | chromium 1440px favorite survives reload
+PASS | chromium 1440px favorite removal
+PASS | chromium 1440px compare four
+PASS | chromium 1440px compare remove
+PASS | chromium 1440px playground text and weight
+PASS | chromium 1440px theme survives reload
+PASS | chromium 1440px deep link
+PASS | chromium 1440px all 55 families render 
+PASS | chromium 1440px no errors during flows 
+PASS | chromium GET / -> 200
+PASS | chromium GET /sitemap.xml -> 200
+PASS | chromium GET /robots.txt -> 200
+PASS | chromium GET /og.png -> 200
+PASS | chromium canonical and social image https://arashkstudio.github.io/arashk-fonts/ https://arashkstudio.github.io/arashk-fonts/og.png
+PASS | firefox 320px layout on all pages 
+PASS | firefox 320px no console errors 
+PASS | firefox 375px layout on all pages 
+PASS | firefox 375px no console errors 
+PASS | firefox 390px layout on all pages 
+PASS | firefox 390px no console errors 
+PASS | firefox 430px layout on all pages 
+PASS | firefox 430px no console errors 
+PASS | firefox 768px layout on all pages 
+PASS | firefox 768px no console errors 
+PASS | firefox 1024px layout on all pages 
+PASS | firefox 1024px no console errors 
+PASS | firefox 1280px layout on all pages 
+PASS | firefox 1280px no console errors 
+PASS | firefox 1440px layout on all pages 
+PASS | firefox 1440px no console errors 
+PASS | firefox 390px navigation and library load
+PASS | firefox 390px search with Arabic yeh
+PASS | firefox 390px category filter
+PASS | firefox 390px sorting
+PASS | firefox 390px 55 unique download links
+PASS | firefox 390px favorite survives reload
+PASS | firefox 390px favorite removal
+PASS | firefox 390px compare four
+PASS | firefox 390px compare remove
+PASS | firefox 390px playground text and weight
+PASS | firefox 390px theme survives reload
+PASS | firefox 390px deep link
+PASS | firefox 390px no errors during flows 
+PASS | firefox 1440px navigation and library load
+PASS | firefox 1440px search with Arabic yeh
+PASS | firefox 1440px category filter
+PASS | firefox 1440px sorting
+PASS | firefox 1440px 55 unique download links
+PASS | firefox 1440px favorite survives reload
+PASS | firefox 1440px favorite removal
+PASS | firefox 1440px compare four
+PASS | firefox 1440px compare remove
+PASS | firefox 1440px playground text and weight
+PASS | firefox 1440px theme survives reload
+PASS | firefox 1440px deep link
+PASS | firefox 1440px all 55 families render 
+PASS | firefox 1440px no errors during flows 
+PASS | firefox GET / -> 200
+PASS | firefox GET /sitemap.xml -> 200
+PASS | firefox GET /robots.txt -> 200
+PASS | firefox GET /og.png -> 200
+PASS | firefox canonical and social image https://arashkstudio.github.io/arashk-fonts/ https://arashkstudio.github.io/arashk-fonts/og.png
+PASS | webkit 320px layout on all pages 
+PASS | webkit 320px no console errors 
+PASS | webkit 375px layout on all pages 
+PASS | webkit 375px no console errors 
+PASS | webkit 390px layout on all pages 
+PASS | webkit 390px no console errors 
+PASS | webkit 430px layout on all pages 
+PASS | webkit 430px no console errors 
+PASS | webkit 768px layout on all pages 
+PASS | webkit 768px no console errors 
+PASS | webkit 1024px layout on all pages 
+PASS | webkit 1024px no console errors 
+PASS | webkit 1280px layout on all pages 
+PASS | webkit 1280px no console errors 
+PASS | webkit 1440px layout on all pages 
+PASS | webkit 1440px no console errors 
+PASS | webkit 390px navigation and library load
+PASS | webkit 390px search with Arabic yeh
+PASS | webkit 390px category filter
+PASS | webkit 390px sorting
+PASS | webkit 390px 55 unique download links
+PASS | webkit 390px favorite survives reload
+PASS | webkit 390px favorite removal
+PASS | webkit 390px compare four
+PASS | webkit 390px compare remove
+PASS | webkit 390px playground text and weight
+PASS | webkit 390px theme survives reload
+PASS | webkit 390px deep link
+PASS | webkit 390px no errors during flows 
+PASS | webkit 1440px navigation and library load
+PASS | webkit 1440px search with Arabic yeh
+PASS | webkit 1440px category filter
+PASS | webkit 1440px sorting
+PASS | webkit 1440px 55 unique download links
+PASS | webkit 1440px favorite survives reload
+PASS | webkit 1440px favorite removal
+PASS | webkit 1440px compare four
+PASS | webkit 1440px compare remove
+PASS | webkit 1440px playground text and weight
+PASS | webkit 1440px theme survives reload
+PASS | webkit 1440px deep link
+PASS | webkit 1440px all 55 families render 
+PASS | webkit 1440px no errors during flows 
+PASS | webkit GET / -> 200
+PASS | webkit GET /sitemap.xml -> 200
+PASS | webkit GET /robots.txt -> 200
+PASS | webkit GET /og.png -> 200
+PASS | webkit canonical and social image https://arashkstudio.github.io/arashk-fonts/ https://arashkstudio.github.io/arashk-fonts/og.png
+OK: 0 failing of 144
